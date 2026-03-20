@@ -11,7 +11,7 @@ RHEL9に関するhosts設定についての情報の取得および設定を行�
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

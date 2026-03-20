@@ -11,7 +11,7 @@ RHEL9に関するブートプロセスシステム表示機能設定について
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

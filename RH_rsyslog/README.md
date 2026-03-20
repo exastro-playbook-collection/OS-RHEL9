@@ -11,7 +11,7 @@ RHEL9に関するアプリケーション通知メッセージログ設定につ
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

@@ -12,7 +12,7 @@ Ansible Role: OS-RHEL9/RH_reboot
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

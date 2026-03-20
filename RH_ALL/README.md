@@ -14,7 +14,7 @@ RHEL9に関する情報の取得および設定を一括で行うロールを提
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

@@ -11,7 +11,7 @@ RHEL9に関するrootログイン制御設定についての情報の取得お�
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

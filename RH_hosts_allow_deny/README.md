@@ -11,7 +11,7 @@ RHEL9に関するアクセス制限(許可/拒否)についての情報の取得
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

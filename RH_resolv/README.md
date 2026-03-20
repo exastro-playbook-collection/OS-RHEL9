@@ -11,7 +11,7 @@ RHEL9に関するリゾルバ設定についての情報の取得および設定
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------
