@@ -11,7 +11,7 @@ RHEL9に関するシステムサービス起動制御についての情報の取
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

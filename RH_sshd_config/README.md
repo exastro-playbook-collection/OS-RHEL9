@@ -11,7 +11,7 @@ RHEL9に関するsshデーモン接続設定についての情報の取得およ
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

@@ -11,7 +11,7 @@ RHEL9に関する全ユーザー共通設定(環境変数など)についての�
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

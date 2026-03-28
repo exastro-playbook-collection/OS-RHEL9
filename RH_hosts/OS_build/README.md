@@ -5,9 +5,9 @@ Ansible Role: OS-RHEL9/RH_hosts/OS_build
 
 # Supports
 - 管理マシン(Ansibleサーバ)
-  * Linux系OS（RHEL8）
-  * Ansible バージョン 2.11.0 以上 (動作確認バージョン [core 2.11.12])
-  * Python バージョン 3.x  (動作確認バージョン 3.6.8)
+  * Linux系OS（AlmaLinux8.10）
+  * Ansible バージョン 2.18.0 以上 (動作確認バージョン [core 2.18.1])
+  * Python バージョン 3.12以上  (動作確認バージョン 3.12.1)
 - 管理対象マシン
   * RHEL9
 
@@ -184,7 +184,7 @@ hostsファイルの内容：
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------

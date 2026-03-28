@@ -11,7 +11,7 @@ RHEL9に関する起動スクリプト関数についての情報の取得およ
 
 # Copyright
 ---------
-Copyright (c) 2024 NEC Corporation
+Copyright (c) 2025 NEC Corporation
 
 # Author Information
 ------------------
